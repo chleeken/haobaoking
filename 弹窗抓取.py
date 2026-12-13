@@ -8,12 +8,11 @@ import time
 import logging
 from typing import Optional, Tuple
 
-# 配置日志
+# 配置日志（仅输出到控制台，不生成日志文件）
 logging.basicConfig(
     level=logging.INFO,
     format="%(asctime)s - %(levelname)s - %(message)s",
     handlers=[
-        logging.FileHandler("popup_monitor.log", encoding="utf-8"),
         logging.StreamHandler()
     ]
 )
